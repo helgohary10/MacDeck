@@ -35,11 +35,13 @@ Plus QR codes, widgets, similar-photo cleanup, a real uninstaller, notch tools a
 - **Light.** One small app, ~21 MB, instead of ten.
 - **Runs on old Macs too** — macOS 14 and up, Intel included.
 
+**Open source from MacDeck:** [newip](https://github.com/helgohary10/newip), the router-restarting part as a small command-line tool.
+
 ### FAQ
 
 **Is it free?** Yes, with the everyday tools. Pro is $2/month or $100 once, and everything is open for the first two weeks.
 
-**Is it open source?** No — this page introduces the app and links to it. The source isn't published.
+**Is it open source?** The app is not. One small piece of it is: [newip](https://github.com/helgohary10/newip).
 
 **Is this the same as other apps named "MacDeck"?** No, several unrelated products share the name. This one has Decky, the small green robot, and its home is **[macdeck.org](https://macdeck.org/)**. → [More](https://macdeck.org/learn/what-is-macdeck/)
 
